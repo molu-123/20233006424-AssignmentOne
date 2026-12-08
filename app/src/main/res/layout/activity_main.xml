@@ -54,12 +54,11 @@
                 android:gravity="center"
                 android:clickable="true"
                 android:focusable="true"
-                android:background="?attr/selectableItemBackground">
+                android:background="@drawable/btn_bg_selector">
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
-                    android:layout_weight="1"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_facilities"
                     android:contentDescription="@string/facilities" />
@@ -80,12 +79,11 @@
                 android:gravity="center"
                 android:clickable="true"
                 android:focusable="true"
-                android:background="?attr/selectableItemBackground">
+                android:background="@drawable/btn_bg_selector">
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
-                    android:layout_weight="1"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_events"
                     android:contentDescription="@string/events" />
@@ -114,12 +112,11 @@
                 android:gravity="center"
                 android:clickable="true"
                 android:focusable="true"
-                android:background="?attr/selectableItemBackground">
+                android:background="@drawable/btn_bg_selector">
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
-                    android:layout_weight="1"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_clubs"
                     android:contentDescription="@string/clubs" />
@@ -140,12 +137,11 @@
                 android:gravity="center"
                 android:clickable="true"
                 android:focusable="true"
-                android:background="?attr/selectableItemBackground">
+                android:background="@drawable/btn_bg_selector">
 
                 <ImageView
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
-                    android:layout_weight="1"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_support"
                     android:contentDescription="@string/support" />
