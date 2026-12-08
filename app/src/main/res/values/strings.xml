@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">AssignmentOne</string>
+    <string name="banner_title">Welcome to CampusLife - Your Pocket Guide to University of Waikato</string>
+    <string name="banner_description">Campus banner</string>
+    <string name="facilities">Facilities</string>
+    <string name="events">Events</string>
+    <string name="clubs">Clubs</string>
+    <string name="support">Support</string>
 </resources>
