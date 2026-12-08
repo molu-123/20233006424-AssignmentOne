@@ -4,13 +4,13 @@
     android:layout_height="match_parent"
     android:orientation="vertical">
 
-    <!-- 顶部区域（包含背景图、暗色遮罩、图标和标题） -->
+    <!-- Top area (including background image, dark mask, icon and title) -->
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1">
 
-        <!-- 1. 背景图（使用 centerCrop 保持比例） -->
+        <!-- background image -->
         <ImageView
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -18,13 +18,13 @@
             android:src="@drawable/img_main_banner"
             android:contentDescription="Banner Background" />
 
-        <!-- 2. 暗色遮罩（让白色文字更清晰，还原作业截图效果） -->
+        <!-- Dark mask -->
         <View
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="#80000000" />
 
-        <!-- 3. 顶部内容层（图标 + 标题） -->
+        <!-- Top content layer (icon + title) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -32,7 +32,7 @@
             android:gravity="center_vertical"
             android:padding="16dp">
 
-            <!-- 左侧图标 -->
+            <!-- Icon on the left -->
             <ImageView
                 android:id="@+id/detailIcon"
                 android:layout_width="@dimen/detail_icon_size"
@@ -41,7 +41,7 @@
                 android:src="@drawable/img_btn_facilities"
                 android:contentDescription="@string/detail_icon" />
 
-            <!-- 右侧标题文字 -->
+            <!-- Title text on the right -->
             <TextView
                 android:id="@+id/detailHeaderTitle"
                 android:layout_width="0dp"
@@ -54,7 +54,7 @@
         </LinearLayout>
     </FrameLayout>
 
-    <!-- 下方内容区（可滚动） -->
+    <!-- The content area below (scrollable） -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -66,7 +66,7 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- 居中粗体标题 -->
+            <!-- Bold and centered title -->
             <TextView
                 android:id="@+id/detailTitle"
                 android:layout_width="match_parent"
@@ -75,8 +75,6 @@
                 android:textStyle="bold"
                 android:textSize="18sp"
                 android:text="@string/placeholder_title" />
-
-            <!-- 左对齐正文 -->
             <TextView
                 android:id="@+id/detailContent"
                 android:layout_width="match_parent"

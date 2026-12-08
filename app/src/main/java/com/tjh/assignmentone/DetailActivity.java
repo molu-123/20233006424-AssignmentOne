@@ -13,7 +13,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class DetailActivity extends AppCompatActivity {
 
-    // 定义顶部的短标题数组（对应 0:Facilities, 1:Events, 2:Clubs, 3:Support）
+    // Define the short title array at the top (corresponding to 0:Facilities, 1:Events, 2:Clubs, 3:Support)
     private static final String[] HEADER_TITLES = {"Facilities", "Events", "Clubs", "Support"};
 
     @Override
@@ -28,33 +28,33 @@ public class DetailActivity extends AppCompatActivity {
             return insets;
         });
 
-        // 1. 接收从 MainActivity 传来的索引值
+        // Receive the index value passed from MainActivity
         int topic = getIntent().getIntExtra(MainActivity.EXTRA_TOPIC, 0);
 
-        // 2. 获取 arrays.xml 中的数据
+        // Obtain the data in arrays.xml
         Resources res = getResources();
         String[] titles = res.getStringArray(R.array.string_array_titles);
         String[] contents = res.getStringArray(R.array.string_array_content);
         String[] images = res.getStringArray(R.array.string_array_images);
 
-        // 3. 根据索引取出数据
+        // Retrieve the data based on the index
         String title = titles[topic];
         String content = contents[topic];
         String imageName = images[topic].trim();
         String headerTitle = HEADER_TITLES[topic];
 
-        // 4. 找到布局中的 View
+        // Find the View in the layout
         TextView titleView = findViewById(R.id.detailTitle);
         TextView contentView = findViewById(R.id.detailContent);
         TextView headerView = findViewById(R.id.detailHeaderTitle);
         ImageView iconView = findViewById(R.id.detailIcon);
 
-        // 5. 设置文字数据
+        // Set text data
         titleView.setText(title);
         contentView.setText(content);
         headerView.setText(headerTitle);
 
-        // 6. 动态根据图片名称获取资源 ID 并设置图片
+        // Dynamically obtain the resource ID based on the image name and set the image
         int resId = res.getIdentifier(imageName, "drawable", getPackageName());
         iconView.setImageResource(resId);
     }
